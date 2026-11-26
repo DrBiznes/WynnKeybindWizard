@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.5.4
 
 - Compare only shows on the bar when Wynntils' compare would actually show something: armor and
   accessories of a type you are wearing, a weapon only while you hold a weapon of that type, or
