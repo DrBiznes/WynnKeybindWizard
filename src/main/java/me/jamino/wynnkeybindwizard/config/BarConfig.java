@@ -127,7 +127,8 @@ public final class BarConfig {
 
             new Entry("Map", "World", "wynntils.keybind.openMainMap"),
             new Entry("Guild Map", "World", "wynntils.keybind.openGuildMap"),
-            new Entry("Third Person", "World", "key.nimblerewynnded.toggleperspective", "key.togglePerspective"),
+            // Nimble ReWynnded takes over the vanilla key, so this covers it too.
+            new Entry("Third Person", "World", "key.togglePerspective"),
             new Entry("Ping", "World", "Ping World"),
             new Entry("Zoom", "World", "zoomify.key.zoom"),
             new Entry("Shaders", "World", "iris.keybind.toggleShaders"),

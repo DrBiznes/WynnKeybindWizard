@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Third Person uses only vanilla's Toggle Perspective key. Nimble ReWynnded now takes over that
+  key instead of registering its own toggle keybind, so one key covers both.
+
 ## 0.5.4
 
 - Compare only shows on the bar when Wynntils' compare would actually show something: armor and
