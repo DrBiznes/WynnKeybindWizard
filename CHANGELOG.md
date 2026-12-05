@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.5.5
 
 - Third Person uses only vanilla's Toggle Perspective key. Nimble ReWynnded now takes over that
   key instead of registering its own toggle keybind, so one key covers both.
